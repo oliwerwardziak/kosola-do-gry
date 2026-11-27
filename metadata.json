@@ -1,0 +1,8 @@
+{
+  "name": "Remix Konsola Jasełek — 50 Efektów Dźwiękowych",
+  "description": "Profesjonalna tablica dźwiękowa z 50 syntetyzowanymi efektami audio do szkolnych i teatralnych jasełek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
